@@ -1,0 +1,85 @@
+/* ── Override Bootstrap defaults to match DataBridge design ── */
+
+/* Primary color */
+:root {
+  --bs-primary:     #6366f1;
+  --bs-primary-rgb: 99, 102, 241;
+  --bs-success:     #10b981;
+  --bs-warning:     #f59e0b;
+  --bs-danger:      #ef4444;
+  --bs-body-font-family: "DM Sans", system-ui, sans-serif;
+  --bs-border-radius: 10px;
+  --bs-border-color: #e4e7f0;
+}
+
+/* Buttons */
+.btn-primary { background-color: #6366f1; border-color: #6366f1; }
+.btn-primary:hover { background-color: #4f52d8; border-color: #4f52d8; }
+
+/* Form controls */
+.form-control, .form-select {
+  border-color: var(--bs-border-color);
+  border-radius: 8px;
+  font-size: 13px;
+  padding: 9px 13px;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+
+.form-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #374151;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+}
+
+/* Cards */
+.card {
+  border-color: #e4e7f0;
+  border-radius: 14px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+/* Tables */
+.table { font-size: 13px; }
+.table > :not(caption) > * > * { padding: 9px 12px; }
+.table thead th {
+  background: #f5f6fb;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7280;
+  border-bottom-width: 1.5px;
+}
+
+/* Badges */
+.badge { font-weight: 600; padding: 4px 10px; border-radius: 99px; }
+
+/* Progress */
+.progress { height: 7px; border-radius: 99px; background-color: #e5e7eb; }
+.progress-bar { border-radius: 99px; }
+
+/* Alerts */
+.alert { border-radius: 10px; font-size: 13px; }
+.alert-success { background: #ecfdf5; border-color: #6ee7b7; color: #065f46; }
+.alert-warning { background: #fffbeb; border-color: #fde68a; color: #92400e; }
+.alert-danger  { background: #fef2f2; border-color: #fca5a5; color: #991b1b; }
+.alert-info    { background: #eef2ff; border-color: #c7d2fe; color: #3730a3; }
+
+/* Modals */
+.modal-content { border-radius: 16px; border: none; }
+.modal-header  { border-bottom-color: #f0f1f8; padding: 20px 24px; }
+.modal-footer  { border-top-color: #f0f1f8; padding: 16px 24px; }
+
+/* Dropdowns */
+.dropdown-menu {
+  border-color: #e4e7f0;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  font-size: 13px;
+}
