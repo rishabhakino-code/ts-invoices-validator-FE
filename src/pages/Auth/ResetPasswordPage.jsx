@@ -82,7 +82,7 @@ export default function ResetPasswordPage() {
             <rect y="14" width="12" height="12" rx="2.5" fill="#818cf8" opacity=".6"/>
             <rect x="14" y="14" width="12" height="12" rx="2.5" fill="#6366f1" opacity=".35"/>
           </svg>
-          <span style={s.logoText}>DataBridge</span>
+          <span style={s.logoText}>TSInvoices</span>
         </div>
 
         <div style={s.iconCircle}>

@@ -19,8 +19,8 @@ export default function DashboardPage() {
     <>
       <div className="page-header">
         <div>
-          <h1 className="page-title">Dashboard</h1>
-          <p className="page-subtitle">Overview of your DataBridge validation activity</p>
+          <h1 className="page-title">TSInvoices</h1>
+          <p className="page-subtitle">Overview of your TSInvoices validation activity</p>
         </div>
         <Link to="/validator" className="btn btn-primary-brand">
           <i className="bi bi-plus-lg" /> New Validation

@@ -88,7 +88,7 @@ export default function Sidebar() {
       <div style={{ flex: 1, overflowY: "auto" }}>
         {/* Logo */}
         <div className="sidebar-logo">
-          <span className="sidebar-logo-text">DataBridge</span>
+          <span className="sidebar-logo-text">TSInvoices</span>
         </div>
 
         {/* Navigation */}

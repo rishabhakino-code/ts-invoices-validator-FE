@@ -38,7 +38,7 @@ export default function LoginPage() {
             <rect y="14" width="12" height="12" rx="2.5" fill="#818cf8" opacity=".6"/>
             <rect x="14" y="14" width="12" height="12" rx="2.5" fill="#6366f1" opacity=".35"/>
           </svg>
-          <span style={s.logoText}>DataBridge</span>
+          <span style={s.logoText}>TSInvoices</span>
         </div>
 
         <h1 style={s.title}>Welcome back</h1>
@@ -119,7 +119,7 @@ export default function LoginPage() {
 
       {/* Footer */}
       <p style={{ color: "var(--text-faint)", fontSize: "0.75rem", marginTop: 28 }}>
-        DataBridge © {new Date().getFullYear()} · Excel/PDF Validation Platform
+        TSInvoices © {new Date().getFullYear()} · Excel/PDF Validation Platform
       </p>
     </div>
   );

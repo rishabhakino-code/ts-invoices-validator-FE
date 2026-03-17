@@ -87,7 +87,7 @@ export default function SignupPage() {
         {/* Logo */}
         <div style={s.logoRow}>
           <Logo />
-          <span style={s.logoText}>DataBridge</span>
+          <span style={s.logoText}>TSInvoices</span>
         </div>
 
         <h1 style={s.title}>Create an account</h1>
@@ -232,7 +232,7 @@ export default function SignupPage() {
       </div>
 
       <p style={{ color: "var(--text-faint)", fontSize: "0.75rem", marginTop: 28 }}>
-        DataBridge © {new Date().getFullYear()} · Excel/PDF Validation Platform
+        TSInvoices © {new Date().getFullYear()} · Excel/PDF Validation Platform
       </p>
     </div>
   );

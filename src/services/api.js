@@ -118,7 +118,7 @@ export const reportApi = {
     link.href  = url;
     const cd   = response.headers['content-disposition'] || '';
     const m    = cd.match(/filename="?([^"]+)"?/);
-    link.download = m ? m[1] : `DataBridge_Report_${sessionId}.xlsx`;
+    link.download = m ? m[1] : `TSInvoices_Report_${sessionId}.xlsx`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

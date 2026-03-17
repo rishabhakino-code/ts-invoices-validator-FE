@@ -45,7 +45,7 @@ export default function Layout() {
               whiteSpace: "nowrap",
               userSelect: "none",
             }}>
-              DataBridge
+              TSInvoices
             </div>
 
             {/* Navigation links */}

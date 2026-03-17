@@ -184,7 +184,7 @@ export default function useValidator() {
       const url = URL.createObjectURL(new Blob([blob]));
       const a = document.createElement('a');
       a.href = url;
-      a.download = `DataBridge_Report_${Date.now()}.xlsx`;
+      a.download = `TSInvoices_Report_${Date.now()}.xlsx`;
       a.click();
       URL.revokeObjectURL(url);
 

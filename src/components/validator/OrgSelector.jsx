@@ -132,7 +132,7 @@ export default function OrgSelector({ mspId, clientIds = [], onMspChange, onClie
                 border: '1px solid var(--bs-border-color, #dee2e6)',
                 borderRadius: '0.375rem',
                 boxShadow: '0 4px 16px rgba(0,0,0,0.12)',
-                width: '100%',
+                width: '98%',
                 maxHeight: '240px',
                 overflowY: 'auto',
                 marginTop: '2px',
